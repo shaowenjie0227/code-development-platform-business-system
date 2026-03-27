@@ -1,0 +1,29 @@
+spring:
+  application:
+    name: business-server
+  profiles:
+    active: dev
+
+server:
+  port: 8081
+
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: true
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+  global-config:
+    db-config:
+      id-type: auto
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+
+business:
+  jwt:
+    secret: "BusinessSystemSecretKeyAtLeast32Bytes!"
+    expire-seconds: 7200
+    issuer: "business-server"
+  session:
+    user-token-key-prefix: "business:user:token:"
+    admin-token-key-prefix: "business:admin:token:"
