@@ -35,27 +35,29 @@ G:/project
 
 ## 运行截图
 
-### ![7eccdd35-601e-40c6-aded-d30a4cb95d5b](G:\project\docs\pictures\7eccdd35-601e-40c6-aded-d30a4cb95d5b.png)
+![7eccdd35-601e-40c6-aded-d30a4cb95d5b](docs/pictures/7eccdd35-601e-40c6-aded-d30a4cb95d5b.png)
 
-![e507fc48-e3b6-4323-9d31-0d3fb7267ae1](G:\project\docs\pictures\e507fc48-e3b6-4323-9d31-0d3fb7267ae1.png)
+![e507fc48-e3b6-4323-9d31-0d3fb7267ae1](docs/pictures/e507fc48-e3b6-4323-9d31-0d3fb7267ae1.png)
 
-![db6b88d1-35cf-4998-b4b0-3c2e9ccfd22c](G:\project\docs\pictures\db6b88d1-35cf-4998-b4b0-3c2e9ccfd22c.png)
+![db6b88d1-35cf-4998-b4b0-3c2e9ccfd22c](docs/pictures/db6b88d1-35cf-4998-b4b0-3c2e9ccfd22c.png)
 
-![bcbba3da-dc40-49f6-9f69-cb6dace7a1b3](G:\project\docs\pictures\bcbba3da-dc40-49f6-9f69-cb6dace7a1b3.png)
+![bcbba3da-dc40-49f6-9f69-cb6dace7a1b3](docs/pictures/bcbba3da-dc40-49f6-9f69-cb6dace7a1b3.png)
 
-![db379ad3-264c-43f6-b1a1-342b809360f1](G:\project\docs\pictures\db379ad3-264c-43f6-b1a1-342b809360f1.png)
+![db379ad3-264c-43f6-b1a1-342b809360f1](docs/pictures/db379ad3-264c-43f6-b1a1-342b809360f1.png)
 
-![1063a65c-d347-4ffe-bac1-8da81fe78f51](G:\project\docs\pictures\1063a65c-d347-4ffe-bac1-8da81fe78f51.png)
+![1063a65c-d347-4ffe-bac1-8da81fe78f51](docs/pictures/1063a65c-d347-4ffe-bac1-8da81fe78f51.png)
 
-![86d0d078-bea7-4e4d-943e-9f21ea6ca3e1](G:\project\docs\pictures\86d0d078-bea7-4e4d-943e-9f21ea6ca3e1.png)
+![86d0d078-bea7-4e4d-943e-9f21ea6ca3e1](docs/pictures/86d0d078-bea7-4e4d-943e-9f21ea6ca3e1.png)
 
-![b4c43a48-f5b9-411a-a8ad-298ddd74add8](G:\project\docs\pictures\b4c43a48-f5b9-411a-a8ad-298ddd74add8.png)
+![b4c43a48-f5b9-411a-a8ad-298ddd74add8](docs/pictures/b4c43a48-f5b9-411a-a8ad-298ddd74add8.png)
 
-![8fa1bb0e-333f-4d8d-ba05-68d468ac111d](G:\project\docs\pictures\8fa1bb0e-333f-4d8d-ba05-68d468ac111d.png)
+![8fa1bb0e-333f-4d8d-ba05-68d468ac111d](docs/pictures/8fa1bb0e-333f-4d8d-ba05-68d468ac111d.png)
 
-![b3c511c0-87c5-4655-b0ca-3ea93c299b99](G:\project\docs\pictures\b3c511c0-87c5-4655-b0ca-3ea93c299b99.png)
+![b3c511c0-87c5-4655-b0ca-3ea93c299b99](docs/pictures/b3c511c0-87c5-4655-b0ca-3ea93c299b99.png)
 
-![68924da6-8318-460d-9b4f-04786b93a9d1](G:\project\docs\pictures\68924da6-8318-460d-9b4f-04786b93a9d1.png)
+![68924da6-8318-460d-9b4f-04786b93a9d1](docs/pictures/68924da6-8318-460d-9b4f-04786b93a9d1.png)
+
+
 
 
 
